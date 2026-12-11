@@ -2,7 +2,7 @@ const portfolioData = {
   name: "James Mwaura",
   title: "Electrical Engineering Student · SPU",
   profilePhoto: "student-portrait.png",
-  bio: "Hi, I'm James Mwaura, an electrical engineering student at Seattle Pacific University with a strong passion for circuit design, power systems, and signal processing. I enjoy hands on engineering projects and applying theoretical knowledge to real world challenges.",
+  bio: "Hi, I'm James Mwaura, an electrical engineering student at Seattle Pacific University. My interests include power systems and renewable energy, embedded systems and robotics, and circuit and PCB design. I would like to work on projects such as renewable energy systems, electronic controls, and power electronics. I enjoy building and testing circuits and applying what I learn to practical engineering problems.",
   email: "James.mwaura204@gmail.com",
   phone: "",
   linkedin: "", // Add your actual LinkedIn profile URL here; generic homepage link removed.
