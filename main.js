@@ -21,10 +21,17 @@ function renderSite() {
   `;
   $("projectsGrid").innerHTML = d.projects.map(project => `
     <div class="project-card reveal">
-      <div class="project-thumb">${safeImage(project.image, project.title)}</div>
+      <div class="project-thumb${project.image ? "" : " project-thumb-text"}">
+        ${project.image ? safeImage(project.image, project.title) : `<span class="project-cover-label">${project.tag}</span><span class="project-cover-name">SupaKool</span><span class="project-cover-caption">Hydroelectric refrigeration</span>`}
+      </div>
       <div class="project-body">
+        ${project.status ? `<div class="project-meta"><span>${project.tag}</span><span class="project-status">${project.status}</span></div>` : ""}
         <h3 class="project-title">${project.title}</h3>
         <p class="project-desc">${project.description}</p>
+        ${project.contributions && project.contributions.length ? `
+          <h4 class="project-subtitle">My contributions so far</h4>
+          <ul class="project-contributions">${project.contributions.map(item => `<li>${item}</li>`).join("")}</ul>` : ""}
+        ${project.progress ? `<p class="project-progress"><strong>Current stage:</strong> ${project.progress}</p>` : ""}
         ${project.details && project.details.length ? `
           <div class="detail-thumbs">
             ${project.details.map(img => `<img src="${img}" alt="${project.title} detail" onclick="openLightbox(this.src)" />`).join("")}

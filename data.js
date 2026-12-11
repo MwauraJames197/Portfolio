@@ -11,6 +11,18 @@ const portfolioData = {
   contactText: "Feel free to reach out for project collaborations, internship inquiries, or just to connect.",
   projects: [
     {
+      title: "SupaKool — Hydroelectric Mini-Fridge",
+      tag: "Senior Design",
+      status: "In Progress",
+      description: "Developing a refrigerator powered by flowing water with a team of three electrical and two mechanical engineering students. The proposed system combines a turbine and generator, charging electronics, battery storage, and power conversion to supply the refrigerator.",
+      contributions: [
+        "Analyzed generator requirements using stream measurements and estimated efficiency.",
+        "Investigated charge controller and battery requirements for the electrical system.",
+        "Contributed to the electrical system architecture and engineering design documentation."
+      ],
+      progress: "Component evaluation and initial electrical testing are underway. Full-system operation and cooling performance have not yet been verified."
+    },
+    {
       title: "Sallen-Key Bandpass Filter",
       tag: "Circuit Design",
       description: "Designed and tested a Sallen-Key bandpass filter tuned around 17 kHz. The project included breadboarding, frequency response testing, peak detection, and comparator behavior verification.",
